@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="assets/styles/mystyle.css">
+
 # Welcome to my GitHub Page! 
 
 <img src="assets/images/github.jpeg" alt="My graduation day" width="250">
