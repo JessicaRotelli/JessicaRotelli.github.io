@@ -1,5 +1,7 @@
 # Welcome to my GitHub Page! 
 
+<img src="assets/images/github.jpeg" alt="My graduation day" width="250">
+
 ## About me 
 
 Hi, I'm Jessica. 
